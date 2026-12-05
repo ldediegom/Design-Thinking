@@ -34,5 +34,5 @@ Aquest document pretén ser una petita referència d'ajuda en la tasca docent du
     * [10. SCAMPER (versió iFest)](4.-etapa-3-ideacio/4.4-eines-de-divergencia/10-scamper-ifest.md)
     * [11. Six Thinking Hats](4.-etapa-3-ideacio/4.4-eines-de-divergencia/11-six-thinking-hats.md)
     * [12. Les 4 lents](4.-etapa-3-ideacio/4.4-eines-de-divergencia/12-les-4-lents.md)
-  * [4.5. Eines per a l'exposició i defensa](4.-etapa-3-ideacio/4.5-eines-exposicio-i-defensa.md)
-* [**5. Webgrafia**](5-webgrafia.md)
+  * [4.5. Eines per a l'exposició i defensa](4.-etapa-3-ideacio/4.5-eines-dexposicio-i-defensa.md)
+* [**5. Webgrafia**](5-webgrafia-general.md)

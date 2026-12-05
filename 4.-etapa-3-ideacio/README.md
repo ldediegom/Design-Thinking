@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # 4. Etapa 3: Ideació
 
 «Ideació» és crear, concebre o generar idees. Per tant, ha arribat el moment de trobar solucions. Aquesta és possiblement l'etapa més temuda, ja que la ideació se sustenta en la creativitat, i aquesta és una competència poc treballada durant l'etapa d'estudiant. Per contra, és una competència molt desenvolupada durant la nostra infantesa. Per això s'ha de perdre la por a ser creatius, com quan jugàvem mentre fèiem servir la nostra imaginació.
