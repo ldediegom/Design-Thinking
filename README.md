@@ -1,3 +1,32 @@
+---
+cover: .gitbook/assets/Gemini_Generated_Image_cv0dptcv0dptcv0d.jpeg
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: full
+    mask: radial
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Introducció
 
 Aquest document pretén ser una petita referència d'ajuda en la tasca docent durant el desenvolupament d'una activitat o projecte amb **Design Thinking**.
