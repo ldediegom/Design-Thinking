@@ -8,25 +8,25 @@ layout:
   cover:
     visible: true
     size: full
-    mask: radial
+    mask: none
   title:
     visible: true
   description:
     visible: true
   tableOfContents:
-    visible: false
+    visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
-    visible: false
+    visible: true
   tags:
     visible: true
   actions:
-    visible: false
+    visible: true
   anchors:
-    visible: false
+    visible: true
 ---
 
 # Introducció
