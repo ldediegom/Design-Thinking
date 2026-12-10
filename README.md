@@ -8,7 +8,7 @@ layout:
   cover:
     visible: true
     size: full
-    mask: none
+    mask: radial
   title:
     visible: true
   description:
