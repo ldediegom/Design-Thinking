@@ -1,5 +1,7 @@
 ---
-cover: .gitbook/assets/Gemini_Generated_Image_cv0dptcv0dptcv0d.jpeg
+cover:
+  light: .gitbook/assets/Gemini_Generated_Image_cv0dptcv0dptcv0d.jpeg
+  dark: .gitbook/assets/Gemini_Generated_Image_cv0dptcv0dptcv0d.jpeg
 coverY: 0
 layout:
   width: default
@@ -12,19 +14,19 @@ layout:
   description:
     visible: true
   tableOfContents:
-    visible: true
+    visible: false
   outline:
-    visible: true
+    visible: false
   pagination:
     visible: true
   metadata:
-    visible: true
+    visible: false
   tags:
     visible: true
   actions:
-    visible: true
+    visible: false
   anchors:
-    visible: true
+    visible: false
 ---
 
 # Introducció
